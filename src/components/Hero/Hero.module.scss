@@ -51,6 +51,23 @@
       color: transparent;
       -webkit-text-fill-color: transparent;
     }
+
+    .profession::after {
+      content: "";
+      display: inline-block;
+      width: 2px;
+      height: 0.85em;
+      margin-left: 0.1em;
+      vertical-align: -0.05em;
+      background: var(--neon-cyan);
+      animation: blink 0.8s steps(2, start) infinite;
+    }
+  }
+}
+
+@keyframes blink {
+  to {
+    visibility: hidden;
   }
 }
 

@@ -10,7 +10,11 @@ const en = {
   hero: {
     greeting: "Hello, I am",
     role: "Your next",
-    profession: "Frontend Developer",
+    professions: [
+      "Frontend Developer",
+      "Backend Developer",
+      "Software Engineer",
+    ],
     description:
       "Specialist in creating high-performance interfaces, combining design with modern technologies.",
     projectsButton: "View Projects",

@@ -1,6 +1,7 @@
 "use client";
 import { LucideTerminal } from "lucide-react";
 
+import useTypewriter from "@/hooks/useTypewriter";
 import useLocale from "@/hooks/useLocale";
 import { getDictionary } from "@/lib/getDictionary";
 
@@ -12,6 +13,7 @@ import styles from "./Hero.module.scss";
 export default function Hero() {
   const locale = useLocale();
   const dict = getDictionary(locale);
+  const profession = useTypewriter(dict.hero.professions);
 
   return (
     <section id="hero" className={styles.hero}>
@@ -23,7 +25,8 @@ export default function Hero() {
           <span>Kayque Sekishiki</span>
 
           <small>
-            {dict.hero.role} <strong>{dict.hero.profession}</strong>
+            {dict.hero.role}{" "}
+            <strong className={styles.profession}>{profession}</strong>
           </small>
         </h2>
 
