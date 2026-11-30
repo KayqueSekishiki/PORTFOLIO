@@ -1,4 +1,12 @@
 const en = {
+  home: {
+    title: "Portfolio",
+    roles: ["Software Engineer", "- Web Developer -", "Game Designer"],
+    enterPortfolio: "Enter Portfolio",
+    languageSelector: "Select language",
+    rocketAlt: "Rocket icon",
+  },
+
   header: {
     about: "About Me",
     career: "Career",

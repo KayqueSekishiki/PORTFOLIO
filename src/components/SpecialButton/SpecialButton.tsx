@@ -5,16 +5,18 @@ import ArrowRightIcon from "@/assets/arrow-right-icon.svg";
 
 type SpecialButtonProps = {
   href: string;
+  label: string;
 };
 
-const SpecialButton = ({ href }: SpecialButtonProps) => {
+const SpecialButton = ({ href, label }: SpecialButtonProps) => {
   return (
     <Link className={styles.cta} href={href} rel="noopener noreferrer">
-      Enter Portfolio
+      {label}
       <Image
         className={styles.buttonIcon}
         src={ArrowRightIcon}
-        alt="Enter Portfolio"
+        alt=""
+        aria-hidden="true"
       />
     </Link>
   );

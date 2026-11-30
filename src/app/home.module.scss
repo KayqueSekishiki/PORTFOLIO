@@ -2,6 +2,7 @@
 @use "../styles/breakpoints" as bp;
 
 .page {
+  position: relative;
   min-height: 100vh;
   display: flex;
   justify-content: center;
@@ -9,6 +10,47 @@
 
   font-family: var(--font-geist-sans);
   background-color: var(--bg-core);
+}
+
+.languageSelector {
+  position: absolute;
+  top: 1.5rem;
+  right: 1.5rem;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  padding: 0.55rem 0.85rem;
+  border: 1px solid var(--surface-border);
+  border-radius: 0.75rem;
+  background: color-mix(in srgb, var(--bg-deep) 85%, transparent);
+  color: var(--text-dim);
+  font-size: 0.875rem;
+
+  button {
+    padding: 0.15rem;
+    background: transparent;
+    color: inherit;
+    font: inherit;
+    font-weight: 700;
+    cursor: pointer;
+    transition: color 0.2s ease;
+
+    &:hover,
+    &:focus-visible {
+      color: var(--neon-cyan);
+    }
+
+    &:focus-visible {
+      outline: 2px solid var(--neon-cyan);
+      outline-offset: 3px;
+      border-radius: 0.15rem;
+    }
+  }
+
+  .activeLanguage {
+    color: var(--neon-cyan);
+  }
 }
 
 .main {

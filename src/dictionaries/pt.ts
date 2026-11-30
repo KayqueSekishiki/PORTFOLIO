@@ -1,4 +1,16 @@
 const pt = {
+  home: {
+    title: "Portfólio",
+    roles: [
+      "Engenheiro de Software",
+      "- Desenvolvedor Web -",
+      "Designer de Jogos",
+    ],
+    enterPortfolio: "Acessar portfólio",
+    languageSelector: "Selecionar idioma",
+    rocketAlt: "Ícone de foguete",
+  },
+
   header: {
     about: "Sobre Mim",
     career: "Carreira",
