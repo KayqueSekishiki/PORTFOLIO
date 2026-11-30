@@ -11,6 +11,7 @@ import { getProjects } from "@/data/projects/projects";
 import ProjectCard from "./ProjectCard/ProjectCard";
 import ProjectTabs, { ProjectFilter } from "./ProjectTabs/ProjectTabs";
 import PrimaryButton from "@/components/PrimaryButton/PrimaryButton";
+import ScrollReveal from "@/components/ScrollReveal/ScrollReveal";
 
 import styles from "./Projects.module.scss";
 
@@ -71,8 +72,10 @@ const Projects = () => {
         </div>
 
         <div key={selectedCategory} className={styles.grid}>
-          {visibleProjects.map((project) => (
-            <ProjectCard key={project.id} project={project} />
+          {visibleProjects.map((project, index) => (
+            <ScrollReveal key={project.id} delay={index * 90}>
+              <ProjectCard project={project} />
+            </ScrollReveal>
           ))}
         </div>
 

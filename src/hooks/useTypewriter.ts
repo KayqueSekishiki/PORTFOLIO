@@ -10,9 +10,20 @@ const useTypewriter = (phrases: readonly string[]): string => {
   const [phraseIndex, setPhraseIndex] = useState(0);
   const [text, setText] = useState("");
   const [isDeleting, setIsDeleting] = useState(false);
+  const [prefersReducedMotion, setPrefersReducedMotion] = useState(false);
 
   useEffect(() => {
-    if (phrases.length === 0) return;
+    const mediaQuery = window.matchMedia("(prefers-reduced-motion: reduce)");
+    const syncPreference = () => setPrefersReducedMotion(mediaQuery.matches);
+
+    syncPreference();
+    mediaQuery.addEventListener("change", syncPreference);
+
+    return () => mediaQuery.removeEventListener("change", syncPreference);
+  }, []);
+
+  useEffect(() => {
+    if (prefersReducedMotion || phrases.length === 0) return;
 
     const phrase = phrases[phraseIndex % phrases.length];
     if (phrase === undefined) return;
@@ -37,9 +48,9 @@ const useTypewriter = (phrases: readonly string[]): string => {
     }, isDeleting ? DELETING_SPEED : TYPING_SPEED);
 
     return () => clearTimeout(timeout);
-  }, [phrases, phraseIndex, text, isDeleting]);
+  }, [phrases, phraseIndex, text, isDeleting, prefersReducedMotion]);
 
-  return text;
+  return prefersReducedMotion ? (phrases[0] ?? "") : text;
 };
 
 export default useTypewriter;

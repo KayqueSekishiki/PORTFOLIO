@@ -9,7 +9,6 @@ import {
   SiLucide,
   SiMysql,
   SiPrisma,
-  SiRadixui,
   SiReact,
   SiShadcnui,
   SiTailwindcss,

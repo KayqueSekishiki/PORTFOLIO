@@ -3,6 +3,7 @@
 import { BriefcaseBusiness } from "lucide-react";
 
 import { getCareers } from "@/data/career/career";
+import ScrollReveal from "@/components/ScrollReveal/ScrollReveal";
 import useLocale from "@/hooks/useLocale";
 import { getDictionary } from "@/lib/getDictionary";
 
@@ -27,11 +28,9 @@ const Career = () => {
           <div className={styles.line} />
 
           {careers.map((item, index) => (
-            <TimelineItem
-              key={item.period}
-              career={item}
-              reverse={index % 2 !== 0}
-            />
+            <ScrollReveal key={item.period} delay={index * 100}>
+              <TimelineItem career={item} reverse={index % 2 !== 0} />
+            </ScrollReveal>
           ))}
         </div>
       </div>
