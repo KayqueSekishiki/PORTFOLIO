@@ -1,32 +1,23 @@
 import { ProjectCategory } from "@/types/project";
 import type { IconType } from "react-icons";
 import type { StaticImageData } from "next/image";
+import { FaSass } from "react-icons/fa6";
 
-import { DiSqllite } from "react-icons/di";
-import { FaSass, FaNodeJs } from "react-icons/fa6";
-import { RiJavascriptLine } from "react-icons/ri";
-
-import {
-  SiExpress,
-  SiGit,
-  SiGodotengine,
-  SiNestjs,
-  SiPostgresql,
-  SiPrisma,
-  SiReact,
-} from "react-icons/si";
+import { SiGit, SiPostgresql, SiReact } from "react-icons/si";
 
 import {
   TbBrandNextjs,
-  TbBrandReactNative,
-  TbBrandRedux,
+  TbBrandPrisma,
+  TbBrandRadixUi,
+  TbBrandReact,
+  TbBrandTailwind,
   TbBrandTypescript,
   TbBrandUnity,
-  TbBrandVite,
 } from "react-icons/tb";
 
 import emBreve from "@/assets/em-breve.jpg";
 import isadoramatos from "@/assets/projects/isadoramatos.png";
+import vintagebarber from "@/assets/projects/vintagebarber.png";
 
 export const projectConfig = [
   {
@@ -39,10 +30,18 @@ export const projectConfig = [
 
   {
     id: 2,
-    category: "mobile",
-    image: emBreve,
-    technologies: [TbBrandReactNative, DiSqllite],
-    demo: "#https://isadoramatos.vercel.app/",
+    category: "web",
+    image: vintagebarber,
+    technologies: [
+      TbBrandNextjs,
+      TbBrandTypescript,
+      TbBrandTailwind,
+      TbBrandPrisma,
+      TbBrandRadixUi,
+      TbBrandReact,
+    ],
+    demo: "https://ks-vintage-barber.vercel.app/",
+    github: "https://github.com/KayqueSekishiki/vintage-barber",
   },
 
   {

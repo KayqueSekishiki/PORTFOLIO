@@ -8,8 +8,9 @@ export const projectsPT = [
 
   {
     id: 2,
-    title: "Em breve",
-    description: "Ainda não temos nada por aqui.",
+    title: "FSW Barber",
+    description:
+      "Vintage Barber é uma aplicação web para encontrar barbearias, consultar serviços e agendar horários. Também permite acompanhar e cancelar reservas, com login pelo Google.",
   },
 
   {

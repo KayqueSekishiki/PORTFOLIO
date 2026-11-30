@@ -8,8 +8,9 @@ export const projectsEN = [
 
   {
     id: 2,
-    title: "Coming soon",
-    description: "There is nothing here yet.",
+    title: "FSW Barber",
+    description:
+      "Vintage Barber is a web application for finding barbershops, browsing services, and booking appointments. Users can also manage or cancel bookings and sign in with Google.",
   },
 
   {
