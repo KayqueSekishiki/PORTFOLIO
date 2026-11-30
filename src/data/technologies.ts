@@ -6,10 +6,15 @@ import {
   SiGit,
   SiGodotengine,
   SiJest,
+  SiLucide,
   SiMysql,
+  SiPrisma,
+  SiRadixui,
   SiReact,
+  SiShadcnui,
   SiTailwindcss,
   SiVitest,
+  SiZod,
 } from "react-icons/si";
 import {
   TbBrandCypress,
@@ -106,6 +111,26 @@ export const technologies = [
     icon: DiMongodb,
     label: "MongoDB",
     href: "https://www.mongodb.com/docs/",
+  },
+  {
+    icon: SiPrisma,
+    label: "Prisma ORM",
+    href: "https://www.prisma.io/docs/prisma-orm/quickstart/postgresql",
+  },
+  {
+    icon: SiZod,
+    label: "Zod",
+    href: "https://zod.dev/#introduction",
+  },
+  {
+    icon: SiShadcnui,
+    label: "Shadcn UI",
+    href: "https://ui.shadcn.com/docs",
+  },
+  {
+    icon: SiLucide,
+    label: "Lucide",
+    href: "https://lucide.dev/guide/react/getting-started",
   },
   {
     icon: SiGit,
