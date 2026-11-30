@@ -25,7 +25,7 @@ export const projectConfig = [
     category: "web",
     image: isadoramatos,
     technologies: [TbBrandNextjs, SiReact, TbBrandTypescript, FaSass],
-    demo: "https://isadoramatos.vercel.app/",
+    link: "https://isadoramatos.vercel.app/",
   },
 
   {
@@ -40,7 +40,7 @@ export const projectConfig = [
       TbBrandRadixUi,
       TbBrandReact,
     ],
-    demo: "https://ks-vintage-barber.vercel.app/",
+    link: "https://ks-vintage-barber.vercel.app/",
     github: "https://github.com/KayqueSekishiki/vintage-barber",
   },
 
@@ -50,7 +50,7 @@ export const projectConfig = [
     image: emBreve,
     technologies: [TbBrandUnity, SiGit],
     github: "#",
-    demo: "#",
+    link: "#",
   },
 
   {
@@ -59,7 +59,7 @@ export const projectConfig = [
     image: emBreve,
     technologies: [SiPostgresql, SiGit],
     github: "#",
-    demo: "#",
+    link: "#",
   },
 
   //   {
@@ -67,7 +67,7 @@ export const projectConfig = [
   //     category: "web",
   //     image: emBreve,
   //     technologies: [TbBrandNextjs, SiReact, RiJavascriptLine, FaSass],
-  //     demo: "#",
+  //     link: "#",
   //   },
 
   //   {
@@ -75,7 +75,7 @@ export const projectConfig = [
   //     category: "mobile",
   //     image: emBreve,
   //     technologies: [TbBrandReactNative, DiSqllite],
-  //     demo: "#",
+  //     link: "#",
   //   },
 
   //   {
@@ -84,7 +84,7 @@ export const projectConfig = [
   //     image: emBreve,
   //     technologies: [TbBrandUnity, SiGit],
   //     github: "#",
-  //     demo: "#",
+  //     link: "#",
   //   },
 
   //   {
@@ -92,7 +92,7 @@ export const projectConfig = [
   //     category: "web",
   //     image: emBreve,
   //     technologies: [TbBrandNextjs, SiNestjs, SiPostgresql, SiPrisma],
-  //     demo: "#",
+  //     link: "#",
   //   },
 
   //   {
@@ -107,7 +107,7 @@ export const projectConfig = [
   //       SiExpress,
   //     ],
   //     github: "#",
-  //     demo: "#",
+  //     link: "#",
   //   },
 
   //   {
@@ -115,7 +115,7 @@ export const projectConfig = [
   //     category: "games",
   //     image: emBreve,
   //     technologies: [SiGodotengine, SiGit],
-  //     demo: "#",
+  //     link: "#",
   //   },
 
   //   {
@@ -123,7 +123,7 @@ export const projectConfig = [
   //     category: "web",
   //     image: emBreve,
   //     technologies: [TbBrandNextjs, SiReact, RiJavascriptLine, FaSass],
-  //     demo: "#",
+  //     link: "#",
   //   },
 
   //   {
@@ -132,7 +132,7 @@ export const projectConfig = [
   //     image: emBreve,
   //     technologies: [SiReact, RiJavascriptLine, FaSass],
   //     github: "#",
-  //     demo: "#",
+  //     link: "#",
   //   },
 
   //   {
@@ -140,7 +140,7 @@ export const projectConfig = [
   //     category: "mobile",
   //     image: emBreve,
   //     technologies: [TbBrandReactNative, SiPostgresql],
-  //     demo: "#",
+  //     link: "#",
   //   },
 
   //   {
@@ -149,13 +149,13 @@ export const projectConfig = [
   //     image: emBreve,
   //     technologies: [SiGit, FaNodeJs],
   //     github: "#",
-  //     demo: "#",
+  //     link: "#",
   //   },
 ] satisfies {
   id: number;
   category: ProjectCategory;
   image: StaticImageData;
   technologies: IconType[];
-  demo: string;
+  link: string;
   github?: string;
 }[];

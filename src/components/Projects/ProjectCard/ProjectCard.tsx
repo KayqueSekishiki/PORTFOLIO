@@ -10,6 +10,8 @@ import { FaGithub } from "react-icons/fa6";
 import styles from "./ProjectCard.module.scss";
 
 import { Project } from "@/types/project";
+import useLocale from "@/hooks/useLocale";
+import { getDictionary } from "@/lib/getDictionary";
 
 type ProjectCardProps = {
   project: Project;
@@ -23,8 +25,10 @@ const categoryColors = {
 } as const;
 
 const ProjectCard = ({ project }: ProjectCardProps) => {
-  const { title, description, image, technologies, github, demo, category } =
+  const { title, description, image, technologies, github, link, category } =
     project;
+  const locale = useLocale();
+  const dict = getDictionary(locale);
 
   const cardStyle = {
     "--accent-color": categoryColors[category],
@@ -57,15 +61,15 @@ const ProjectCard = ({ project }: ProjectCardProps) => {
           </div>
 
           <div className={styles.links}>
-            {demo && (
+            {link && (
               <Link
                 className={styles.link}
-                href={demo}
+                href={link}
                 target="_blank"
                 rel="noopener noreferrer"
               >
                 <ExternalLink size={16} />
-                <span>Demo</span>
+                <span>{dict.projects.accessLink}</span>
               </Link>
             )}
 

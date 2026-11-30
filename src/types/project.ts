@@ -10,5 +10,5 @@ export type Project = {
   image: string | StaticImageData;
   technologies: React.ElementType[];
   github?: string;
-  demo?: string;
+  link?: string;
 };

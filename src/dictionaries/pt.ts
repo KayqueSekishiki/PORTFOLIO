@@ -33,6 +33,7 @@ const pt = {
   projects: {
     title: "PROJETOS",
     subtitle: "Curadoria dos meus melhores trabalhos técnicos.",
+    accessLink: "Acessar",
     showMore: "Mostrar mais",
     showLess: "Mostrar menos",
     tabs: {

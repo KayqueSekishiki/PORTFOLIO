@@ -34,6 +34,7 @@ const en = {
   projects: {
     title: "PROJECTS",
     subtitle: "Curated selection of my best technical work.",
+    accessLink: "Access",
     showMore: "Show more",
     showLess: "Show less",
 
