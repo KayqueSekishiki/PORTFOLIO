@@ -15,8 +15,9 @@ export const projectsPT = [
 
   {
     id: 3,
-    title: "Em breve",
-    description: "Ainda não temos nada por aqui.",
+    title: "MyTermoo",
+    description:
+      "Projeto de estudo desenvolvido em React, inspirado na dinâmica do Termo. No MyTermoo, o jogador tenta descobrir uma palavra em português em até seis tentativas, usando pistas por cores.",
   },
 
   {

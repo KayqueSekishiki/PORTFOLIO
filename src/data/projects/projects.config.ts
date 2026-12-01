@@ -6,18 +6,19 @@ import { FaSass } from "react-icons/fa6";
 import { SiGit, SiPostgresql, SiReact } from "react-icons/si";
 
 import {
+  TbBrandJavascript,
   TbBrandNextjs,
   TbBrandPrisma,
   TbBrandRadixUi,
   TbBrandReact,
   TbBrandTailwind,
   TbBrandTypescript,
-  TbBrandUnity,
 } from "react-icons/tb";
 
 import emBreve from "@/assets/em-breve.jpg";
 import isadoramatos from "@/assets/projects/isadoramatos.png";
 import vintagebarber from "@/assets/projects/vintagebarber.png";
+import mytermoo from "@/assets/projects/mytermoo.jpg";
 
 export const projectConfig = [
   {
@@ -47,10 +48,10 @@ export const projectConfig = [
   {
     id: 3,
     category: "games",
-    image: emBreve,
-    technologies: [TbBrandUnity, SiGit],
-    github: "#",
-    link: "#",
+    image: mytermoo,
+    technologies: [TbBrandReact, TbBrandJavascript],
+    github: "https://github.com/KayqueSekishiki/myTermoo",
+    link: "https://ks-mytermoo.vercel.app/",
   },
 
   {

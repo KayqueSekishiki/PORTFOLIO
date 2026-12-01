@@ -15,8 +15,9 @@ export const projectsEN = [
 
   {
     id: 3,
-    title: "Coming soon",
-    description: "There is nothing here yet.",
+    title: "MyTermoo",
+    description:
+      "A study project built with React, inspired by Termo’s word-guessing gameplay. Players have six attempts to find a five-letter Portuguese word, using color-coded clues.",
   },
 
   {
