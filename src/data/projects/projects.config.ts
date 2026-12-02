@@ -1,16 +1,18 @@
 import { ProjectCategory } from "@/types/project";
 import type { IconType } from "react-icons";
 import type { StaticImageData } from "next/image";
-import { FaSass } from "react-icons/fa6";
+import { FaNodeJs, FaSass } from "react-icons/fa6";
 
-import { SiGit, SiPostgresql, SiReact } from "react-icons/si";
+import { SiExpress, SiGit, SiPostgresql, SiReact } from "react-icons/si";
 
 import {
   TbBrandJavascript,
   TbBrandNextjs,
+  TbBrandNodejs,
   TbBrandPrisma,
   TbBrandRadixUi,
   TbBrandReact,
+  TbBrandReactNative,
   TbBrandTailwind,
   TbBrandTypescript,
 } from "react-icons/tb";
@@ -19,6 +21,8 @@ import emBreve from "@/assets/em-breve.jpg";
 import isadoramatos from "@/assets/projects/isadoramatos.png";
 import vintagebarber from "@/assets/projects/vintagebarber.png";
 import mytermoo from "@/assets/projects/mytermoo.jpg";
+import recebecerto from "@/assets/projects/recebecerto.jpg";
+import { RiJavascriptLine } from "react-icons/ri";
 
 export const projectConfig = [
   {
@@ -56,11 +60,11 @@ export const projectConfig = [
 
   {
     id: 4,
-    category: "others",
-    image: emBreve,
-    technologies: [SiPostgresql, SiGit],
+    category: "web",
+    image: recebecerto,
+    technologies: [TbBrandReact, TbBrandNodejs, SiExpress, SiPostgresql],
     github: "#",
-    link: "#",
+    link: "https://ks-recebecerto.vercel.app/",
   },
 
   //   {
@@ -127,31 +131,31 @@ export const projectConfig = [
   //     link: "#",
   //   },
 
-  //   {
-  //     id: 12,
-  //     category: "games",
-  //     image: emBreve,
-  //     technologies: [SiReact, RiJavascriptLine, FaSass],
-  //     github: "#",
-  //     link: "#",
-  //   },
+  {
+    id: 12,
+    category: "games",
+    image: emBreve,
+    technologies: [SiReact, RiJavascriptLine, FaSass],
+    github: "#",
+    link: "#",
+  },
 
-  //   {
-  //     id: 13,
-  //     category: "mobile",
-  //     image: emBreve,
-  //     technologies: [TbBrandReactNative, SiPostgresql],
-  //     link: "#",
-  //   },
+  {
+    id: 13,
+    category: "mobile",
+    image: emBreve,
+    technologies: [TbBrandReactNative, SiPostgresql],
+    link: "#",
+  },
 
-  //   {
-  //     id: 14,
-  //     category: "others",
-  //     image: emBreve,
-  //     technologies: [SiGit, FaNodeJs],
-  //     github: "#",
-  //     link: "#",
-  //   },
+  {
+    id: 14,
+    category: "others",
+    image: emBreve,
+    technologies: [SiGit, FaNodeJs],
+    github: "#",
+    link: "#",
+  },
 ] satisfies {
   id: number;
   category: ProjectCategory;

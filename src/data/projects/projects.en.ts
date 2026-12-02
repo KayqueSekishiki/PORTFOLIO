@@ -22,8 +22,9 @@ export const projectsEN = [
 
   {
     id: 4,
-    title: "Coming soon",
-    description: "There is nothing here yet.",
+    title: "RecebeCerto",
+    description:
+      "RecebeCerto is a responsive web app for managing clients and charges, tracking payments, and viewing financial reports with charts. Built with React, Node.js, Express, and PostgreSQL, with JWT authentication.",
   },
 
   //   {

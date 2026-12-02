@@ -22,8 +22,9 @@ export const projectsPT = [
 
   {
     id: 4,
-    title: "Em breve",
-    description: "Ainda não temos nada por aqui.",
+    title: "RecebeCerto",
+    description:
+      "RecebeCerto é uma aplicação web responsiva para gerenciar clientes e cobranças, acompanhar pagamentos e visualizar relatórios financeiros com gráficos. Desenvolvida com React, Node.js, Express e PostgreSQL, com autenticação JWT.",
   },
 
   //   {
