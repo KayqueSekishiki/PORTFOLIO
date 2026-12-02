@@ -63,7 +63,6 @@ export const projectConfig = [
     category: "web",
     image: recebecerto,
     technologies: [TbBrandReact, TbBrandNodejs, SiExpress, SiPostgresql],
-    github: "#",
     link: "https://ks-recebecerto.vercel.app/",
   },
 
@@ -136,7 +135,7 @@ export const projectConfig = [
     category: "games",
     image: emBreve,
     technologies: [SiReact, RiJavascriptLine, FaSass],
-    github: "#",
+    github: "https://github.com/KayqueSekishiki",
     link: "#",
   },
 
@@ -145,6 +144,7 @@ export const projectConfig = [
     category: "mobile",
     image: emBreve,
     technologies: [TbBrandReactNative, SiPostgresql],
+    github: "https://github.com/KayqueSekishiki",
     link: "#",
   },
 
@@ -153,7 +153,7 @@ export const projectConfig = [
     category: "others",
     image: emBreve,
     technologies: [SiGit, FaNodeJs],
-    github: "#",
+    github: "https://github.com/KayqueSekishiki",
     link: "#",
   },
 ] satisfies {
